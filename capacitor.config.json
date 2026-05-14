@@ -1,0 +1,11 @@
+{
+  "appId": "tr.okul.blokpatlat",
+  "appName": "Blok Patlat",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
